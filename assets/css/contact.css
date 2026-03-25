@@ -1,0 +1,79 @@
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .content {
+        background-color: #1a1a1a;
+        color: #ffffff;
+        display: flex;
+        gap:200px;
+        justify-content: space-between;
+        align-items: flex-start; 
+        min-height: 100vh;
+        padding: 80px; 
+    }
+
+    .contact-form {
+        padding: 20px; 
+        margin-bottom: 100px; 
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 55%; 
+    }
+
+    h1 {
+        margin-bottom: 20px;
+        font-size: 85px; 
+    }
+
+    .form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    input {
+        background: #1a1a1a;
+        height: 50px;
+        border: none; 
+        border-bottom: 1px solid #555; 
+        color: white; 
+        outline: none;
+    }
+
+    .btn-send {
+        background-color: #444;
+        color: white;
+        border: none;
+        padding: 15px 60px;
+        cursor: pointer;
+        margin-top: 20px;
+        transition: 0.3s;
+        width: max-content; 
+    }
+
+    .btn-send:hover {
+        background-color: #e8e8e8;
+        color: #111; 
+    }
+    .contact-info {
+        width: 35%; 
+        padding-top: 50px; 
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+    }
+    .info-block h3 {
+        color: #777;
+        margin-bottom: 10px;
+        font-weight: normal;
+    }
+    .info-block p {
+        color: #ccc;
+        line-height: 1.6;
+    }
